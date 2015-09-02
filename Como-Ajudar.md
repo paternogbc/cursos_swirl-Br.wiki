@@ -1,3 +1,4 @@
+![](http://i.imgur.com/fNC9TLa.jpg)
 ## Seja um voluntário do projeto __swirl-Br__
 
  * Convide amigos para ajudar na tradução
