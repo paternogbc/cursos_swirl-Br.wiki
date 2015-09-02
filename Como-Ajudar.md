@@ -1,4 +1,4 @@
-![](http://i.imgur.com/fNC9TLa.jpg)
+![](http://i.imgur.com/DUIdoj7.jpg)
 
 ## Seja um voluntário do Projeto __swirl-Br__
 
